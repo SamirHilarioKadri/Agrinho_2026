@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho Paraná 2026 | Sustentabilidade e Inovação</title>
+    <style>
+        :root {
+            --primary: #1b5e20;
+            --primary-light: #4caf50;
+            --accent: #e65100;
+            --text: #2c3e50;
+            --background: #f4f7f4;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(27, 94, 32, 0.85), rgba(27, 94, 32, 0.85)), url('https://unsplash.com') no-repeat center center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        header .badge {
+            background-color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .countdown-container {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-top: -50px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 10;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .countdown-container h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+        }
+
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            background: #fdfaf6;
+            border: 1px solid #fcefe3;
+            padding: 15px;
+            border-radius: 8px;
+            min-width: 90px;
+        }
+
+        .time-box span {
+            display: block;
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        .time-box label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #7f8c8d;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 35px;
+            font-size: 2rem;
+        }
+
+        .intro-box {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .grid-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .category-card {
+            background: var(--white);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .category-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #0e2a10;
+            color: #a3b8a5;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        footer a { color: var(--white); text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="badge">PARANÁ — 31ª EDIÇÃO</div>
+        <h1>Agrinho 2026</h1>
+        <p>“Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente”</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="countdown-container">
+            <h3 id="countdown-title">Tempo restante para avaliação final do concurso</h3>
+            <div class="countdown-timer" id="timer">
+                <div class="time-box"><span id="days">00</span><label>Dias</label></div>
+                <div class="time-box"><span id="hours">00</span><label>Horas</label></div>
+                <div class="time-box"><span id="minutes">00</span><label>Minutos</label></div>
+                <div class="time-box"><span id="seconds">00</span><label>Segundos</label></div>
+            </div>
+        </div>
+
+        <section class="intro-box">
+            <h2>Tecnologia e Sustentabilidade no Campo</h2>
+            <p>O Programa Agrinho é uma iniciativa do <strong>Sistema FAEP/SENAR-PR</strong>. O projeto estimula a criatividade e a inovação nas escolas públicas e particulares, desafiando a comunidade escolar a pensar de forma crítica em prol do desenvolvimento sustentável do meio rural.</p>
+        </section>
+
+        <section style="margin-top: 50px;">
+            <h2 class="section-title">Eixos de Tecnologia e Aprendizado</h2>
+            <div class="grid-categories">
+                <div class="category-card">
+                    <h3>🤖 Robótica e Programação</h3>
+                    <p>Onde estudantes criam protótipos focados na automação agrícola e inteligência artificial para o campo.</p>
+                </div>
+                <div class="category-card">
+                    <h3>📝 Redação Conectada</h3>
+                    <p>A escrita digital promovida através das ferramentas educacionais integradas com a SEED-PR.</p>
+                </div>
+                <div class="category-card">
+                    <h3>🌾 Práticas Sustentáveis</h3>
+                    <p>Soluções ecológicas para a preservação de nascentes, solos e gestão inteligente de recursos.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Página informativa desenvolvida para o Concurso Agrinho Paraná.</p>
+        <p style="margin-top: 5px; font-size: 0.8rem;">Visite o site oficial do <a href="https://www.sistemafaep.org.br/agrinho/" target="_blank">Sistema FAEP/SENAR-PR</a>.</p>
+    </footer>
+
+    <script>
+        // Data final baseada nas bancas avaliadoras da SEED-PR (28 de Agosto de 2026)
+        const targetDate = new Date("August 28, 2026 23:59:59").getTime();
+
+        const countdownInterval = setInterval(function() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerHTML = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds;
+
+            if (difference < 0) {
+                clearInterval(countdownInterval);
+                document.getElementById("countdown-title").innerHTML = "Etapa de Avaliação Encerrada!";
+                document.getElementById("timer").style.display = "none";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
